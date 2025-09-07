@@ -28,7 +28,7 @@ This project includes both Backend and Frontend components.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Kunal-8759/Pulse.git
+   git clone 
    ```
 
 2. **Navigate to backend directory and install dependencies**
