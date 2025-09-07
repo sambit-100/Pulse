@@ -1,0 +1,241 @@
+.modal-overlay-rev {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-container-rev {
+  background-color: var(--card);
+  border-radius: var(--border-radius);
+  box-shadow: 0 25px 50px -12px var(--shadow-color);
+  width: 100%;
+  max-width: 1024px;
+  height: 680px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border:1.5px solid var(--border);
+}
+
+.modal-content-rev {
+  padding: 50px 40px 30px;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.progress-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  height: 4px;
+  background-color: var(--muted);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: var(--progress);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.step-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  min-height: 0;
+}
+
+.step-image-container {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-image {
+  width: 16rem;
+  height: 16rem;
+  object-fit: contain;
+  border-radius:50%;
+  border : 1.5px solid var(--border);
+
+}
+
+.step-text-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0 10px;
+}
+
+.step-title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.step-description {
+  font-size: var(--text-base);
+  color: var(--muted-foreground);
+  line-height: 1.5;
+  max-width: 480px;
+  margin: 0 auto 16px;
+}
+
+.step-list {
+  list-style: none;
+  text-align: left;
+  color: var(--muted-foreground);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.step-list li {
+  margin-bottom: 6px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.step-list li::before {
+  content: "•";
+  color: var(--progress);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+  padding-top: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: var(--text-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  min-width: 100px;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.btn-primary:hover {
+  background-color: hsl(210 100% 48%);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+}
+
+.btn-secondary:hover {
+  background-color: var(--hover);
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn:disabled:hover {
+  transform: none;
+}
+
+.close-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: var(--muted-foreground);
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.close-button:hover {
+  color: var(--foreground);
+}
+
+.btn-full-width {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .modal-overlay {
+    padding: 10px;
+  }
+
+  .modal-content {
+    padding: 40px 20px 20px;
+  }
+
+
+  .step-title {
+    font-size: 1.5rem;
+  }
+
+  .step-description {
+    font-size: var(--text-base);
+  }
+
+  .step-list {
+    font-size: var(--text-sm);
+  }
+
+  .navigation-buttons {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .btn {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-container {
+    height: 500px;
+  }
+
+}
